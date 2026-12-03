@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KM · Centro de Estética Avanzada — Madrid, Retiro</title>
+<meta name="description" content="KM Centro de Estética Avanzada en Madrid (Retiro). Masajes, tratamientos faciales y corporales. Reserva por WhatsApp en segundos.">
+<style>
+:root{
+  --ink:#2b2320; --ink-soft:#6b5f58; --cream:#faf6f1; --sand:#f1e7dc;
+  --rose:#b98a7a; --rose-deep:#9c6a58; --gold:#c9a227; --line:#e6d9cc;
+  --wa:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+a{color:inherit;text-decoration:none}
+
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;flex-direction:column;line-height:1.1}
+.logo b{font-family:Georgia,serif;font-size:26px;letter-spacing:.18em;font-weight:400}
+.logo span{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-soft)}
+.nav-links{display:flex;gap:28px;font-size:14px;color:var(--ink-soft)}
+.nav-links a:hover{color:var(--rose-deep)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:100px;font-size:14.5px;font-weight:600;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#000;transform:translateY(-1px)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(.94);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--rose);color:var(--rose-deep)}
+
+.hero{padding:88px 0 72px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-180px;top:-140px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#f3e3d6 0%,rgba(243,227,214,0) 68%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:22px}
+.eyebrow:before{content:"";width:34px;height:1px;background:var(--rose)}
+h1{font-size:clamp(38px,5vw,58px);line-height:1.08;margin-bottom:22px}
+h1 em{font-style:italic;color:var(--rose-deep)}
+.lead{font-size:17.5px;color:var(--ink-soft);max-width:490px;margin-bottom:32px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.rating{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:13.5px;color:var(--ink-soft)}
+.stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.hero-img{border-radius:220px 220px 20px 20px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(70,45,30,.35);aspect-ratio:4/5;background:linear-gradient(160deg,#e9d6c6,#d8bda8 60%,#c79d86)}
+.hero-img div{width:100%;height:100%;display:flex;align-items:flex-end;justify-content:center;padding:26px}
+.hero-img p{color:#fff;font-family:Georgia,serif;font-size:15px;letter-spacing:.06em;text-align:center;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+
+section{padding:82px 0}
+.sec-head{max-width:640px;margin-bottom:52px}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin-bottom:14px}
+.sec-head p{color:var(--ink-soft);font-size:16px}
+
+.services{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:30px 26px;transition:.3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(70,45,30,.4);border-color:#dfc9b6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--sand);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{font-size:14.5px;color:var(--ink-soft)}
+.card ul{list-style:none;margin-top:14px;font-size:13.5px;color:var(--ink-soft)}
+.card ul li{padding-left:16px;position:relative;margin-bottom:5px}
+.card ul li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--rose)}
+
+.chat-sec{background:linear-gradient(180deg,var(--cream),#f6ece2)}
+.chat-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
+.phone{max-width:380px;border-radius:34px;background:#fff;box-shadow:0 40px 80px -34px rgba(60,35,20,.5);overflow:hidden;border:1px solid #e8dcd0;margin:0 auto}
+.phone-top{background:#075e54;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px}
+.avatar{width:38px;height:38px;border-radius:50%;background:#0b7a6d;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:15px;letter-spacing:.05em}
+.phone-top b{font-size:14.5px;font-weight:600;display:block;line-height:1.2}
+.phone-top small{font-size:11.5px;opacity:.8}
+.chat-body{height:430px;overflow-y:auto;padding:18px 14px;background:#ece5dd;display:flex;flex-direction:column;gap:9px}
+.msg{max-width:82%;padding:9px 13px;border-radius:12px;font-size:13.8px;line-height:1.45;animation:in .22s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.msg.bot{background:#fff;align-self:flex-start;border-top-left-radius:3px}
+.msg.user{background:#dcf8c6;align-self:flex-end;border-top-right-radius:3px}
+.msg time{display:block;font-size:10px;color:#8d8d8d;text-align:right;margin-top:3px}
+.chat-foot{padding:10px 14px;background:#f0f0f0;font-size:12px;color:#6b6b6b;text-align:center;border-top:1px solid #e2e2e2}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{border:1px solid var(--rose);color:var(--rose-deep);background:#fff;border-radius:100px;padding:9px 16px;font-size:13px;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{background:var(--rose-deep);color:#fff;border-color:var(--rose-deep)}
+.chip:disabled{opacity:.4;cursor:default}
+.steps{list-style:none;counter-reset:s}
+.steps li{position:relative;padding-left:56px;margin-bottom:26px}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-4px;width:38px;height:38px;border-radius:50%;border:1px solid var(--rose);color:var(--rose-deep);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:17px}
+.steps b{display:block;font-size:16px;margin-bottom:4px}
+.steps span{font-size:14.5px;color:var(--ink-soft)}
+
+.cta-band{background:var(--ink);color:#fff;text-align:center;padding:76px 0}
+.cta-band h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:16px}
+.cta-band p{color:#cbbdb4;max-width:560px;margin:0 auto 32px;font-size:16px}
+.cta-band .rating{justify-content:center;color:#a99a91;margin-top:0;margin-bottom:26px}
+
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.info{border:1px solid var(--line);border-radius:16px;padding:26px;background:#fff}
+.info h4{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:10px;font-weight:600}
+.info p{font-size:15px;color:var(--ink-soft)}
+.info p b{color:var(--ink);font-weight:600}
+
+footer{background:#241d1a;color:#9c8f88;padding:44px 0;font-size:13.5px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.demo-note{margin-top:26px;padding-top:22px;border-top:1px solid #3a302c;font-size:12.5px;color:#7d716b}
+
+@media(max-width:900px){
+  .hero-grid,.chat-grid{grid-template-columns:1fr;gap:42px}
+  .hero-img{max-width:420px;margin:0 auto;aspect-ratio:1/1;border-radius:200px}
+  .grid-3,.info-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  section{padding:60px 0}
+  .hero{padding:56px 0 44px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo"><b>KM</b><span>Centro de Estética Avanzada</span></div>
+    <nav class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#asistente">Reserva online</a>
+      <a href="#centro">El centro</a>
+    </nav>
+    <a class="btn btn-dark" href="#asistente">Reservar cita</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Madrid · El Retiro</span>
+      <h1>Cuidarte bien,<br><em>sin esperar</em> a que te contesten</h1>
+      <p class="lead">Masajes, tratamientos faciales y corporales en el corazón del Retiro. Reserva tu cita en segundos, a cualquier hora, directamente por WhatsApp.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="#asistente">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 01-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 012.41 5.82c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+          Reservar por WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#servicios">Ver tratamientos</a>
+      </div>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span><b>4,9</b> sobre 5 · 55 reseñas en Google</span>
+      </div>
+    </div>
+    <div class="hero-img"><div><p>Espacio de calma<br>en el corazón del Retiro</p></div></div>
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Tratamientos que se adaptan a ti</h2>
+      <p>Cada piel y cada cuerpo piden algo distinto. Trabajamos con protocolo personalizado y productos de primera línea.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9c6a58" stroke-width="1.6"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div>
+        <h3>Masajes</h3>
+        <p>Descontracturantes, relajantes y drenaje linfático para soltar la tensión del día a día.</p>
+        <ul><li>Relajante 60 min</li><li>Descontracturante profundo</li><li>Drenaje linfático manual</li></ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9c6a58" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></div>
+        <h3>Faciales</h3>
+        <p>Limpieza profunda, hidratación intensiva y radiofrecuencia para devolver luminosidad.</p>
+        <ul><li>Limpieza profunda</li><li>Hidratación y vitaminas</li><li>Radiofrecuencia facial</li></ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9c6a58" stroke-width="1.6"><path d="M4 18c3-8 6-11 8-11s5 3 8 11"/><path d="M4 18h16"/></svg></div>
+        <h3>Corporales</h3>
+        <p>Maderoterapia, presoterapia y envolturas para moldear y descongestionar.</p>
+        <ul><li>Maderoterapia</li><li>Presoterapia</li><li>Envoltura reafirmante</li></ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9c6a58" stroke-width="1.6"><path d="M12 3v18M7 7l10 10M17 7L7 17"/></svg></div>
+        <h3>Depilación</h3>
+        <p>Láser diodo y cera tibia, con protocolo suave incluso para pieles sensibles.</p>
+        <ul><li>Láser diodo</li><li>Cera tibia</li><li>Zonas pequeñas</li></ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9c6a58" stroke-width="1.6"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div>
+        <h3>Aparatología</h3>
+        <p>Equipos de última generación para potenciar resultados sin tiempos de recuperación.</p>
+        <ul><li>Presoterapia</li><li>Criolipólisis</li><li>Electroestimulación</li></ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9c6a58" stroke-width="1.6"><path d="M12 3c3 3 6 6 6 9a6 6 0 11-12 0c0-3 3-6 6-9z"/></svg></div>
+        <h3>Rituales</h3>
+        <p>Sesiones combinadas de 90 minutos: cuerpo y rostro en una sola visita.</p>
+        <ul><li>Ritual Detox</li><li>Ritual Anti-edad</li><li>Ritual Prenatal</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chat-sec" id="asistente">
+  <div class="wrap chat-grid">
+    <div>
+      <span class="eyebrow">Asistente 24/7</span>
+      <h2 style="font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin-bottom:16px">Reserva sin llamar<br>y sin esperar respuesta</h2>
+      <p style="color:var(--ink-soft);margin-bottom:28px">Mientras tú atiendes a una clienta en cabina, el asistente contesta, informa de precios y agenda la cita. Todo por el mismo WhatsApp del centro.</p>
+      <ol class="steps">
+        <li><b>La clienta escribe</b><span>Consulta por un masaje o un tratamiento facial a cualquier hora.</span></li>
+        <li><b>El asistente responde solo</b><span>Informa de servicios, duración y precio, y propone huecos reales de agenda.</span></li>
+        <li><b>La cita queda confirmada</b><span>Te llega al teléfono con nombre, servicio y hora. Sin llamadas perdidas.</span></li>
+      </ol>
+      <div class="chips">
+        <button class="chip" data-demo="masaje">Masaje relajante</button>
+        <button class="chip" data-demo="facial">Limpieza facial</button>
+        <button class="chip" data-demo="precio">¿Cuánto cuesta?</button>
+      </div>
+    </div>
+    <div>
+      <div class="phone">
+        <div class="phone-top">
+          <div class="avatar">KM</div>
+          <div><b>KM Centro de Estética</b><small>en línea · responde al instante</small></div>
+        </div>
+        <div class="chat-body" id="chat"></div>
+        <div class="chat-foot">Demostración interactiva · datos de ejemplo</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="centro">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Un centro en el Retiro</h2>
+      <p>A pocos minutos del parque, con cabinas individuales y un equipo que lleva años cuidando a las mismas clientas.</p>
+    </div>
+    <div class="info-grid">
+      <div class="info">
+        <h4>Horario</h4>
+        <p><b>Lunes a viernes</b><br>10:00 – 20:30</p>
+        <p style="margin-top:10px"><b>Sábado</b><br>10:00 – 14:00</p>
+      </div>
+      <div class="info">
+        <h4>Zona</h4>
+        <p><b>Madrid · Retiro</b><br>A minutos del parque, bien conectado en metro y bus.</p>
+      </div>
+      <div class="info">
+        <h4>Reservas</h4>
+        <p><b>WhatsApp</b> · 24 horas<br>Confirmación inmediata, cambio de cita sin llamar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <span class="eyebrow" style="color:#c9a227;display:inline-flex">Tu próxima cita</span>
+    <h2>Reserva en 30 segundos</h2>
+    <div class="rating"><span class="stars">★★★★★</span><span>4,9 · 55 reseñas</span></div>
+    <p>Escríbenos por WhatsApp y elige el hueco que mejor te venga. Te confirmamos al momento.</p>
+    <a class="btn btn-wa" href="#asistente">Reservar ahora</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="logo" style="color:#fff"><b style="color:#fff">KM</b><span style="color:#7d716b">Centro de Estética Avanzada</span></div>
+      <div>Madrid · El Retiro</div>
+    </div>
+    <div class="demo-note">Propuesta de demostración preparada para KM Centro de Estética Avanzada. El asistente mostrado es una simulación para que veas cómo funcionaría con tus clientas; los precios y horarios pueden ajustarse a los tuyos.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const chat = document.getElementById('chat');
+  const chips = document.querySelectorAll('.chip');
+  let busy = false;
+
+  const now = () => {
+    const d = new Date();
+    return d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0');
+  };
+
+  function add(text, who){
+    const div = document.createElement('div');
+    div.className = 'msg ' + who;
+    div.innerHTML = text.replace(/\n/g,'<br>') + '<time>'+now()+'</time>';
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+    return div;
+  }
+
+  function typing(){
+    const div = document.createElement('div');
+    div.className = 'msg bot';
+    div.innerHTML = '<span style="letter-spacing:2px;color:#9a9a9a">• • •</span>';
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+    return div;
+  }
+
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+
+  const flows = {
+    masaje: [
+      ['user','Hola, quería un masaje relajante'],
+      ['bot','¡Hola! Claro que sí. Tenemos masaje relajante de 60 minutos, 45 €.\n¿Te vendría bien esta semana?'],
+      ['user','Sí, el jueves por la tarde'],
+      ['bot','Perfecto. El jueves tengo libre a las 17:00 o a las 18:30. ¿Cuál prefieres?'],
+      ['user','A las 18:30'],
+      ['bot','Reservado: masaje relajante de 60 min, jueves a las 18:30. Te esperamos en el centro. Si necesitas cambiarla, escríbeme por aquí y lo ajustamos.']
+    ],
+    facial: [
+      ['user','Hola, ¿hacen limpieza facial?'],
+      ['bot','Sí. La limpieza profunda son 50 minutos, 50 €, e incluye extracción y mascarilla calmante.\n¿Tienes la piel sensible?'],
+      ['user','Un poco sensible'],
+      ['bot','Entonces te recomiendo la versión con ácido suave, mismo precio. ¿Te reservo para esta semana? Tengo mañana a las 11:00 y el viernes a las 16:00.'],
+      ['user','Mañana a las 11'],
+      ['bot','Hecho: limpieza facial suave, mañana a las 11:00. Recuerda venir sin maquillaje si puedes. ¡Te esperamos!']
+    ],
+    precio: [
+      ['user','¿Cuánto cuestan los tratamientos?'],
+      ['bot','Te resumo lo más pedido:\n• Masaje relajante 60 min — 45 €\n• Descontracturante 50 min — 50 €\n• Limpieza facial — 50 €\n• Radiofrecuencia facial — 60 €\n• Ritual 90 min — 75 €'],
+      ['user','¿Y el ritual qué incluye?'],
+      ['bot','El ritual son 90 minutos: masaje corporal + tratamiento facial, con un precio conjunto de 75 € en vez de 95 € por separado.\n¿Quieres que te busque hueco?'],
+      ['user','Sí, para el sábado'],
+      ['bot','El sábado tengo a las 10:30 y a las 12:00. ¿Cuál te viene mejor?']
+    ]
+  };
+
+  async function play(key){
+    if (busy) return;
+    busy = true;
+    chips.forEach(c => c.disabled = true);
+    chat.innerHTML = '';
+    const flow = flows[key];
+    await wait(300);
+    for (const [who, text] of flow){
+      if (who === 'bot'){
+        const t = typing();
+        await wait(900 + Math.random()*600);
+        t.remove();
+      } else {
+        await wait(500);
+      }
+      add(text, who);
+      await wait(who === 'bot' ? 500 : 350);
+    }
+    busy = false;
+    chips.forEach(c => c.disabled = false);
+  }
+
+  chips.forEach(c => c.addEventListener('click', () => play(c.dataset.demo)));
+
+  // arranque: mostrar el flujo del masaje solo
+  setTimeout(() => play('masaje'), 700);
+})();
+</script>
+</body>
+</html>
